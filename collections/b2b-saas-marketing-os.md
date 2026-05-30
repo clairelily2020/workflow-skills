@@ -1,0 +1,43 @@
+# B2B SaaS Marketing OS
+
+This collection is for small B2B SaaS teams that need AI agents to handle repeatable marketing work with clear quality gates.
+
+## Jobs
+
+1. Build a verified ICP company list.
+2. Create answer-engine friendly content briefs.
+3. Write weekly/monthly marketing reports.
+4. Produce short-form B2B ad briefs.
+5. Decide whether external skills/plugins are worth installing.
+
+## Recommended Skills
+
+| Job | Skill |
+|---|---|
+| Trade show and exhibitor research | `exhibitor-icp-list-builder` |
+| GEO and AI search content | `answer-engine-content` |
+| Weekly/monthly reporting | `marketing-reporting-pack` |
+| Paid social video creative | `b2b-motion-ad-creative` |
+| Tool/plugin evaluation | `workflow-install-gate` |
+
+## Example Prompt
+
+```text
+Use b2b-saas-marketing-os.
+I have an exhibitor CSV and a booth map screenshot.
+Target ICP: B2B companies that sell through trade shows.
+Build a verified company list, reject fake/inactive links, and suggest the next action for A-tier companies.
+```
+
+## Output
+
+```text
+Source:
+Goal:
+Recommended skills:
+Execution plan:
+Outputs:
+Quality gates:
+Next action:
+```
+
