@@ -2,6 +2,7 @@
 *.log
 *.tmp
 node_modules/
+.libtv/
 .env
 .env.*
 *.key
@@ -15,4 +16,3 @@ node_modules/
 *.jpeg
 *.mp4
 *.mov
-

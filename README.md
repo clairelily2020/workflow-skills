@@ -1,6 +1,6 @@
 # Workflow Skills
 
-![Workflow Skills hero](images/workflow-skills-hero.svg)
+![Workflow Skills hero](images/workflow-skills-hero-libtv.png)
 
 Reusable AI workflow skills for people who need agents to do real work, not just answer questions.
 

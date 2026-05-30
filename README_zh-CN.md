@@ -1,6 +1,6 @@
 # Workflow Skills：给 AI Agent 用的可复用工作流
 
-![Workflow Skills hero](images/workflow-skills-hero.svg)
+![Workflow Skills hero](images/workflow-skills-hero-libtv.png)
 
 这不是提示词合集，也不是“让 AI 帮你想想”的泛泛模板。
 
