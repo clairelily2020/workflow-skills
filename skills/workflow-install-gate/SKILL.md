@@ -1,6 +1,6 @@
 ---
 name: workflow-install-gate
-description: Evaluate whether to install, update, create, or skip an external skill, plugin, MCP server, automation, or workflow package. Use when the user asks about installing a GitHub skill, adding a plugin, adopting a workflow framework, or comparing a new tool against existing local workflows.
+description: Evaluate whether to install, update, create, or skip an external AI skill, GitHub workflow, plugin, MCP server, connector, automation, or agent package. Use when the user asks about installing a skill repo, adding a plugin, adopting a workflow framework, comparing a new tool with existing local workflows, avoiding duplicate skills, checking maintenance quality, or deciding whether to fold an idea into an existing skill. Outputs an install decision with overlap, useful delta, risk, local changes, and rollback notes.
 metadata:
   output: install-decision
 ---
@@ -49,4 +49,3 @@ What changes locally:
 Risk:
 Rollback:
 ```
-

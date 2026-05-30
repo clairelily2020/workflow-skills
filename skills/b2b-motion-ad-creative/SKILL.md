@@ -1,6 +1,6 @@
 ---
 name: b2b-motion-ad-creative
-description: Create high-impact but credible B2B motion ad concepts for short-form paid social, product demos, display/video ads, and founder-led creative. Use when the user asks for TikTok ads, YouTube Shorts, LinkedIn video ads, Reddit ads, punchy product demo ads, Remotion/GSAP/HTML motion, or short-form B2B creative direction.
+description: Create high-impact but credible B2B motion ad briefs for short-form paid social, SaaS product demos, display/video ads, founder-led creative, retargeting clips, and product-led storyboards. Use when the user asks for TikTok ads, YouTube Shorts, LinkedIn video ads, Reddit ads, Meta ads, SaaS demo videos, punchy hooks, Remotion compositions, GSAP/HTML motion, or short-form B2B creative direction. Outputs platform, aspect ratio, audience, hook, visual mechanism, scene-by-scene script, CTA, muted-view check, mobile legibility check, and risk notes.
 metadata:
   output: b2b-motion-ad-brief
 ---
@@ -78,4 +78,3 @@ Risk notes:
 - Text fits at mobile size.
 - The first frame has a clear hook.
 - Product/process proof appears before the midpoint.
-

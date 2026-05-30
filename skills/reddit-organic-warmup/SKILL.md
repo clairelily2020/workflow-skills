@@ -1,6 +1,6 @@
 ---
 name: reddit-organic-warmup
-description: Create low-risk Reddit organic post drafts and comment packs for account warming, karma building, and lightweight community participation. Use when the user mentions Reddit organic content, subreddit posting, account warmup, karma, pet content, hobby content, or non-promotional Reddit comments.
+description: Create low-risk Reddit organic post drafts, subreddit-native title options, first comments, and reply banks for account warmup, karma building, pet posts, hobby communities, and non-promotional community participation. Use when the user mentions Reddit organic content, subreddit posting, account warming, karma, cat/dog/pet content, hobby content, community replies, comment banks, or avoiding spammy Reddit behavior. Outputs a ready-to-review Reddit post/comment pack with risk notes and posting boundaries.
 metadata:
   output: reddit-post-comment-pack
 ---
@@ -78,4 +78,3 @@ Best next step:
 - No forced slang.
 - No emojis unless the subreddit commonly uses them.
 - Comments should sound like a person participating, not a campaign.
-

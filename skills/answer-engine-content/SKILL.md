@@ -1,6 +1,6 @@
 ---
 name: answer-engine-content
-description: Create answer-engine and AI-search friendly content briefs for factual pages, comparison pages, landing pages, and FAQ content. Use when the user mentions GEO, AI search, LLM citations, ChatGPT visibility, Perplexity visibility, answer engines, or content intended to be quoted by AI assistants.
+description: Create answer-engine and AI-search friendly content briefs for GEO, LLM citations, ChatGPT visibility, Perplexity visibility, Gemini/Copilot answers, comparison pages, factual guides, landing pages, reports, and FAQ content. Use when the user mentions generative engine optimization, answer engine optimization, AI search content, content that should be cited by AI assistants, competitor comparison pages, source-backed articles, or fact-checking for search visibility. Outputs target query, page type, short answer, source table, outline, FAQ, fact-check notes, and publish-readiness status.
 metadata:
   output: answer-engine-content-brief
 ---
@@ -78,4 +78,3 @@ Publish readiness:
 - No invented competitor details.
 - Every comparison row needs a source or a clear "unknown" label.
 - Update dates when facts are time-sensitive.
-

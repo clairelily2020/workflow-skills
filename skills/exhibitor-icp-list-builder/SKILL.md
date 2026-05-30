@@ -1,6 +1,6 @@
 ---
 name: exhibitor-icp-list-builder
-description: Build verified ICP company lists from trade show exhibitor files, booth maps, floorplan screenshots, logo walls, OCR outputs, or messy exported CSV/XLSX lists. Use when the user asks to identify exhibitors, extract companies from venue areas, clean fake or inactive links, produce research-ready company lists, or select priority ICP companies from event data.
+description: Build verified ICP company lists from trade show exhibitor exports, booth maps, floorplan screenshots, hall maps, logo walls, OCR results, and messy CSV/XLSX files. Use when the user asks to identify exhibitors, extract company names from event images, map a venue zone to companies, clean fake or inactive websites, validate LinkedIn/company pages, deduplicate exhibitor data, score ICP fit, or produce a research-ready B2B lead list. Outputs a tiered company list with source confidence, verification status, reject reasons, fit score, research angle, and recommended next step.
 metadata:
   output: verified-company-list
 ---
@@ -75,4 +75,3 @@ Rejected:
 Top rejection reasons:
 Recommended next step:
 ```
-

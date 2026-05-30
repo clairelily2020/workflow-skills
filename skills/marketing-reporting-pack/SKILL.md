@@ -1,6 +1,6 @@
 ---
 name: marketing-reporting-pack
-description: Generate weekly or monthly marketing reports that consolidate acquisition, activation, pipeline, channel performance, experiments, and next actions. Use when the user asks for a marketing weekly report, monthly review, growth summary, channel review, or KPI recap.
+description: Generate weekly and monthly marketing reports that consolidate acquisition, activation, pipeline, channel performance, paid ads, SEO, social, outbound, website analytics, experiments, blockers, and next actions. Use when the user asks for a marketing weekly report, monthly review, growth summary, KPI recap, channel review, founder update, investor-style marketing snapshot, or data-backed team report. Outputs a compact report with headline bullets, metric tables, source-traceable numbers, experiment notes, risks, and next actions.
 metadata:
   output: marketing-report
 ---
@@ -80,4 +80,3 @@ Use this skill to create compact marketing reports with traceable metrics and cl
 - Weekly reports should fit on one page when possible.
 - Monthly reports should be concise enough for leadership review.
 - Do not hide missing data. Label it and state the next step.
-
