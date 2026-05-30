@@ -1,0 +1,81 @@
+---
+name: answer-engine-content
+description: Create answer-engine and AI-search friendly content briefs for factual pages, comparison pages, landing pages, and FAQ content. Use when the user mentions GEO, AI search, LLM citations, ChatGPT visibility, Perplexity visibility, answer engines, or content intended to be quoted by AI assistants.
+metadata:
+  output: answer-engine-content-brief
+---
+
+# Answer Engine Content
+
+Use this skill to create content that is easy for answer engines and AI assistants to parse, verify, and cite.
+
+## Inputs
+
+- Topic
+- Target audience
+- Page type: factual guide, comparison page, landing page, FAQ, or report
+- Source URLs or data files
+- Competitors or alternatives, if relevant
+
+## Workflow
+
+1. **Define the query**
+   - Write the likely user questions the page should answer.
+   - Keep each page focused on one search intent.
+
+2. **Build a source table**
+   - List each factual claim.
+   - Attach the source URL, access date, and note.
+   - Separate first-party claims from third-party facts.
+
+3. **Structure for citation**
+   - Short answer at the top.
+   - Clear headings.
+   - Concise paragraphs.
+   - Tables for comparisons.
+   - FAQ at the end.
+
+4. **Write neutrally**
+   - Avoid hype, vague claims, and unsupported superlatives.
+   - Do not attack competitors.
+   - Use exact definitions and dates when the topic changes over time.
+
+5. **Fact-check**
+   - Verify every data point before publishing.
+   - Check competitor claims against official pages.
+   - Mark stale or uncertain facts.
+
+## Output Format
+
+```text
+Target query:
+Page type:
+Audience:
+Short answer:
+
+Source table:
+| Claim | Source | Access date | Notes |
+|---|---|---|---|
+
+Outline:
+1.
+2.
+3.
+
+FAQ:
+1.
+2.
+3.
+
+Fact-check notes:
+Publish readiness:
+```
+
+## Quality Gates
+
+- No unsupported statistics.
+- No vague "best" claims without criteria.
+- No invented competitor details.
+- Every comparison row needs a source or a clear "unknown" label.
+- Update dates when facts are time-sensitive.
+
