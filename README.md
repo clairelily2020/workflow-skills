@@ -27,6 +27,7 @@ Use this when you are doing:
 
 - trade show exhibitor research
 - ICP company list building
+- GEO citation audits (what AI engines actually cite for your category, right now)
 - answer-engine optimization
 - weekly and monthly marketing reporting
 - short-form B2B ad creative
@@ -38,6 +39,7 @@ Skills:
 
 - [`b2b-saas-marketing-os`](skills/b2b-saas-marketing-os/SKILL.md)
 - [`exhibitor-icp-list-builder`](skills/exhibitor-icp-list-builder/SKILL.md)
+- [`geo-citation-scout`](skills/geo-citation-scout/SKILL.md)
 - [`answer-engine-content`](skills/answer-engine-content/SKILL.md)
 - [`marketing-reporting-pack`](skills/marketing-reporting-pack/SKILL.md)
 - [`b2b-motion-ad-creative`](skills/b2b-motion-ad-creative/SKILL.md)
@@ -90,7 +92,8 @@ Skill:
 |---|---|---|
 | [`workflow-install-gate`](skills/workflow-install-gate/SKILL.md) | Evaluating GitHub skills, plugins, MCP servers, and automation packages | install / update / create / skip decision |
 | [`exhibitor-icp-list-builder`](skills/exhibitor-icp-list-builder/SKILL.md) | Turning event files, floorplans, booth maps, logo walls, and OCR into verified company lists | tiered ICP list with verification status |
-| [`answer-engine-content`](skills/answer-engine-content/SKILL.md) | GEO, AI search, LLM citations, comparison pages, factual guides, FAQ pages | source-backed content brief |
+| [`geo-citation-scout`](skills/geo-citation-scout/SKILL.md) | Querying Perplexity/ChatGPT/Google AI Overview with real buyer questions to see what they actually cite, then turning gaps into a website/social/backlink plan | per-query citation audit + execution package |
+| [`answer-engine-content`](skills/answer-engine-content/SKILL.md) | GEO, AI search, LLM citations, comparison pages, factual guides, FAQ pages, when you already know the topic and just want a fast brief | source-backed content brief |
 | [`marketing-reporting-pack`](skills/marketing-reporting-pack/SKILL.md) | Weekly/monthly marketing reports and founder updates | compact report with traceable metrics |
 | [`b2b-motion-ad-creative`](skills/b2b-motion-ad-creative/SKILL.md) | TikTok, YouTube Shorts, LinkedIn video, Reddit ads, product demo clips | scene-by-scene ad brief |
 | [`reddit-organic-warmup`](skills/reddit-organic-warmup/SKILL.md) | Reddit organic posting, karma building, reply banks, low-risk community activity | post/comment pack |
@@ -107,7 +110,18 @@ Platforms: X, LinkedIn, Xiaohongshu, WeChat.
 Output: platform drafts, visual asset plan, publish checklist.
 ```
 
-### Example 2: build a verified ICP list from a trade show floorplan
+### Example 2: find out what AI search actually cites for your category
+
+```text
+Use geo-citation-scout.
+Product: https://example.com
+Goal: find out what Perplexity, ChatGPT, and Google AI Overview cite for the
+15-25 real questions our buyers ask before they talk to sales.
+Output: per-query citation audit, prioritized content gaps, and an
+execution package (website briefs, social calendar, backlink plan).
+```
+
+### Example 3: build a verified ICP list from a trade show floorplan
 
 ```text
 Use b2b-saas-marketing-os.
@@ -116,7 +130,7 @@ Target ICP: B2B suppliers that sell through trade shows.
 Output: A/B/C/reject company list with verification status and next action.
 ```
 
-### Example 3: create a B2B ad concept from one product insight
+### Example 4: create a B2B ad concept from one product insight
 
 ```text
 Use b2b-motion-ad-creative.
@@ -126,7 +140,7 @@ Platform: TikTok and LinkedIn video.
 Output: 15-second ad brief, hook, scenes, CTA, mobile legibility notes.
 ```
 
-### Example 4: turn a story idea into a short-drama production plan
+### Example 5: turn a story idea into a short-drama production plan
 
 ```text
 Use story-drama-creator-os.
@@ -164,6 +178,7 @@ Need a full role workflow? Use a collection skill:
 Need one narrow job? Use an atomic skill:
 - workflow-install-gate
 - exhibitor-icp-list-builder
+- geo-citation-scout
 - answer-engine-content
 - marketing-reporting-pack
 - b2b-motion-ad-creative

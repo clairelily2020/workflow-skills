@@ -5,17 +5,19 @@ This collection is for small B2B SaaS teams that need AI agents to handle repeat
 ## Jobs
 
 1. Build a verified ICP company list.
-2. Create answer-engine friendly content briefs.
-3. Write weekly/monthly marketing reports.
-4. Produce short-form B2B ad briefs.
-5. Decide whether external skills/plugins are worth installing.
+2. Audit what AI answer engines actually cite for your category, and close the gaps.
+3. Create answer-engine friendly content briefs.
+4. Write weekly/monthly marketing reports.
+5. Produce short-form B2B ad briefs.
+6. Decide whether external skills/plugins are worth installing.
 
 ## Recommended Skills
 
 | Job | Skill |
 |---|---|
 | Trade show and exhibitor research | `exhibitor-icp-list-builder` |
-| GEO and AI search content | `answer-engine-content` |
+| GEO citation audit + website/social/backlink execution plan | `geo-citation-scout` |
+| Fast answer-engine content brief (no research step) | `answer-engine-content` |
 | Weekly/monthly reporting | `marketing-reporting-pack` |
 | Paid social video creative | `b2b-motion-ad-creative` |
 | Tool/plugin evaluation | `workflow-install-gate` |

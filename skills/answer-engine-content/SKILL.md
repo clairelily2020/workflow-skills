@@ -9,6 +9,8 @@ metadata:
 
 Use this skill to create content that is easy for answer engines and AI assistants to parse, verify, and cite.
 
+This skill writes a citation-friendly brief from best-practice structure and your own source material. It does not check what AI engines are actually citing right now for your topic. If you want the brief grounded in real citation data instead of assumptions, run [`geo-citation-scout`](../geo-citation-scout/SKILL.md) first, it queries Perplexity/ChatGPT/Google AI Overview with your real buyer questions, finds out who is winning each one, and can hand you back a content brief for each confirmed gap. Use this skill on its own when you already know the topic and just need a fast, well-structured draft without doing that research first.
+
 ## Inputs
 
 - Topic
