@@ -1,5 +1,7 @@
 # B2B SaaS Marketing OS
 
+September update / 9 月升级：see [bilingual upgrade notes](b2b-marketing-upgrade-2026-09.md). New skills cover market signals, isolated landing-page delivery and sales handoffs.
+
 This collection is for small B2B SaaS teams that need AI agents to handle repeatable marketing work with clear quality gates.
 
 ## Jobs
@@ -42,4 +44,3 @@ Outputs:
 Quality gates:
 Next action:
 ```
-
