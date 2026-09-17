@@ -1,60 +1,24 @@
 ---
 name: b2b-saas-marketing-os
-description: Role-level workflow for B2B SaaS founders, growth marketers, and lean marketing teams. Use when the user needs an AI agent to coordinate exhibitor research, ICP list building, GEO citation audits, answer-engine content, marketing reports, paid social ad briefs, and tool/plugin evaluation. Routes work to exhibitor-icp-list-builder, geo-citation-scout, answer-engine-content, marketing-reporting-pack, b2b-motion-ad-creative, and workflow-install-gate. Outputs a practical execution plan, required inputs, quality gates, and next action.
+description: Coordinate cross-functional B2B marketing work across strategy, demand, content and revenue operations. Use for team-level goals; narrow tasks can use one specialist directly.
 metadata:
   output: b2b-saas-marketing-plan
 ---
 
-# B2B SaaS Marketing OS
+# B2B Marketing Coordinator
+Respond in the user's language. Use the current company profile, objective and available source material. Infer routine choices; ask only when the missing choice materially changes the result or authority.
+Own priority, routing and synthesis. Strategy owns ICP/offer; demand owns channel hypotheses; content owns delivery assets; revenue ops owns qualification and sales handoff.
+Use the smallest relevant skill set:
+- market-signal-brief for evidence-backed experiments
+- marketing-reporting-pack for channel diagnosis
+- answer-engine-content for source-backed content
+- exhibitor-icp-list-builder for event account research
+- b2b-landing-page for isolated page delivery
+- b2b-motion-ad-creative for video briefs
+- revenue-handoff for sales preparation
+These skills are available in the full package. If one is absent, use available evidence and state the limitation rather than requiring an installation. GEO Citation Scout is optional when real answer-engine observations are requested.
 
-Use this skill when the user wants a complete B2B SaaS marketing workflow, not a single isolated asset.
-
-## Route To Atomic Skills
-
-- ICP and lead research: `exhibitor-icp-list-builder`
-- GEO citation audit (what AI engines actually cite right now): `geo-citation-scout`
-- AI search and GEO content brief (no research step, fast draft): `answer-engine-content`
-- Weekly/monthly reports: `marketing-reporting-pack`
-- Paid social creative: `b2b-motion-ad-creative`
-- New tool or workflow evaluation: `workflow-install-gate`
-
-## Intake
-
-Ask for only the missing inputs that change execution:
-
-- Product or company context
-- ICP definition
-- Current source files or links
-- Target channel
-- Deadline
-- Approval boundary
-
-## Workflow
-
-1. Identify the marketing job.
-2. Choose the smallest skill set that can complete it.
-3. Define required inputs.
-4. Run the workflow.
-5. Apply quality gates.
-6. Return output and next action.
-
-## Output Format
-
-```text
-Goal:
-Recommended skills:
-Inputs needed:
-Execution plan:
-Outputs:
-Quality gates:
-Risks:
-Next action:
-```
-
-## Quality Gates
-
-- Do not produce outreach-ready lists without verification status.
-- Do not invent metrics, customer names, or product claims.
-- Do not recommend installing tools without running `workflow-install-gate`.
-- Do not treat marketing reports as reliable unless numbers trace back to a source.
-
+Produce the requested artifact, not merely a proposed routing plan. Read specialist outputs before summarizing decisions. Mark an unavailable source as unknown; continue independent work.
+Give each handoff the objective, owner, evidence, deliverable, relevant checks and next action. Keep job progress separate from commercial progress.
+Reuse explicit approval for its exact action, target and version. Research or drafting does not authorize publishing, spending, CRM writes or sending.
+A draft ends after delivery and QA. External execution requires a capable executor, scoped authority, receipt and outcome verification. Do not fabricate delivery, commercial outcomes or background runs.
